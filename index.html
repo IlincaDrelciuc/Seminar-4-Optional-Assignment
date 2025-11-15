@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Library</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+
+</head>
+
+<body>
+    <div class="container my-4">
+        <h1 class="mb-4 text-center">My Music Library</h1>
+
+        <!-- Search input -->
+        <div class="mb-3">
+            <input type="text" id="searchInput" class="form-control" placeholder="Search by artist or album...">
+        </div>
+
+        <!-- Sorting options -->
+        <div class="mb-4 d-flex gap-2">
+            <button class="btn btn-outline-primary" id="sortArtist">Sort by Artist (A-Z)</button>
+            <button class="btn btn-outline-primary" id="sortAlbum">Sort by Album (A-Z)</button>
+            <button class="btn btn-outline-primary" id="sortTracksAsc">Sort by Tracks ↑</button>
+            <button class="btn btn-outline-primary" id="sortTracksDesc">Sort by Tracks ↓</button>
+        </div>
+
+        <!-- Album grid -->
+        <div class="row" id="albumGrid">
+            <!-- Album cards will be injected here -->
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="tracklistModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Album Title</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Tracklist and statistics will go here -->
+                </div>
+                <div class="modal-footer">
+                    <a href="#" target="_blank" class="btn btn-success" id="spotifyBtn">Play on Spotify</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close Tracklist</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JS -->
+    <script src="scripts/library.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+/* Ensure cards have same height */
+.card {
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Album images consistent aspect ratio */
+.card-img-top {
+    object-fit: cover;
+    height: 200px;
+}
+
+/* Tracklist table styling */
+.tracklist-table {
+    width: 100%;
+}
+
+.tracklist-table th,
+.tracklist-table td {
+    padding: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.tracklist-table a {
+    text-decoration: none;
+}
+
+.tracklist-table a:hover {
+    text-decoration: underline;
+}
